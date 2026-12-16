@@ -1,0 +1,8 @@
+Production:
+→ App.submit(input): Effect<Session>
+  -> SessionService.create(options) // Effect RPC over fetch
+    → new SessionStore(config) [errors: StoreError; side effects: writes database]
+    → repository.save(session) src/session.ts:42:7 — persist session
+Tests:
+→ App.submit(fake): Effect<Session>
+  → TestSessionService.create() # in memory

@@ -1,0 +1,13 @@
+Before:
+submitForm
+  createSession
+    persistPrompt
+    launchAgent
+  navigateToSession
+After:
+submitForm
+  createSession
+-     persistPrompt
++     persistPromptWithRetry
+    launchAgent
+  navigateToSession

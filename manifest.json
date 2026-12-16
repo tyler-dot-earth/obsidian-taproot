@@ -1,0 +1,15 @@
+{
+	"id": "taproot",
+	"name": "Taproot",
+	"version": "0.1.0",
+	"minAppVersion": "1.5.0",
+	"description": "Make call trees easier to read in planning and review notes.",
+	"author": "tyler.earth",
+	"isDesktopOnly": false,
+	"authorUrl": "https://tyler.earth/",
+	"fundingUrl": {
+		"GitHub Sponsor": "https://github.com/sponsors/tyler-dot-earth",
+		"Ko-Fi": "https://ko-fi.com/tylerdotearth",
+		"Buy Me a Coffee": "https://buymeacoffee.com/tyler.earth"
+	}
+}

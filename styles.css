@@ -1,0 +1,92 @@
+.taproot-block pre.taproot {
+	position: relative;
+	padding: var(--size-4-4);
+	overflow-x: auto;
+	color: var(--text-normal);
+	background: var(--code-background);
+	border: 1px solid var(--background-modifier-border);
+	border-radius: var(--radius-m);
+}
+.taproot-block .taproot code {
+	display: block;
+	width: max-content;
+	min-width: 100%;
+	padding: 0;
+	white-space: pre;
+	font-family: var(--font-monospace);
+	font-size: var(--code-size);
+	line-height: 1.7;
+	background: transparent;
+	color: inherit;
+}
+.taproot-line {
+	display: inline-block;
+	min-width: 100%;
+}
+.taproot-indent {
+	background: repeating-linear-gradient(
+		to right,
+		transparent 0,
+		transparent calc(2ch - 1px),
+		var(--background-modifier-border) calc(2ch - 1px),
+		var(--background-modifier-border) 2ch
+	);
+}
+.taproot-tree,
+.taproot-arrow {
+	color: var(--text-faint);
+}
+.taproot-call {
+	color: var(--color-cyan);
+	font-weight: 600;
+}
+.taproot-receiver {
+	color: var(--color-blue);
+}
+.taproot-new {
+	color: var(--color-purple);
+	font-weight: 600;
+}
+.taproot-args {
+	color: var(--text-muted);
+}
+.taproot-type {
+	color: var(--color-purple);
+}
+.taproot-error {
+	color: var(--color-red);
+}
+.taproot-side-effect {
+	color: var(--color-orange);
+}
+.taproot-location {
+	color: var(--color-green);
+	text-decoration: underline dotted;
+	text-underline-offset: 3px;
+}
+.taproot-comment {
+	color: var(--text-muted);
+	font-style: italic;
+}
+.taproot-section {
+	color: var(--text-normal);
+	font-weight: 700;
+}
+.taproot-add {
+	background: rgba(var(--color-green-rgb), 0.12);
+}
+.taproot-remove {
+	background: rgba(var(--color-red-rgb), 0.12);
+}
+.taproot-diff-add {
+	color: var(--color-green);
+	font-weight: 700;
+}
+.taproot-diff-remove {
+	color: var(--color-red);
+	font-weight: 700;
+}
+.taproot-block .copy-code-button {
+	top: var(--size-4-2);
+	right: var(--size-4-2);
+}

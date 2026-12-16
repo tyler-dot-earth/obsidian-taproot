@@ -1,0 +1,14 @@
+node_modules
+main.js
+app.css
+data.json
+*.map
+.direnv
+.DS_Store
+*.tsbuildinfo
+coverage
+dist
+.idea
+.vscode
+example/vault/.obsidian/workspace*.json
+example/vault/.obsidian/plugins/

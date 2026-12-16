@@ -1,0 +1,16 @@
+{
+	"name": "@tyler.earth/taproot",
+	"version": "0.1.0",
+	"private": true,
+	"type": "module",
+	"exports": {
+		".": "./src/index.ts"
+	},
+	"scripts": {
+		"test": "pnpm --dir ../.. exec vitest run packages/taproot/src",
+		"typecheck": "tsc --noEmit"
+	},
+	"dependencies": {
+		"effect": "4.0.0-rc.113"
+	}
+}
