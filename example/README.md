@@ -10,7 +10,16 @@ The setup script links only the three plugin artifacts into this example vault a
 
 Verify every note in reading view and live preview with the caret in the paragraph after the fence, in both light and dark themes
 
-The Copy button should preserve the block's exact source, and raw fences remain editable when the caret enters them
+The copy icon should match a native code block, copy the block's exact source, briefly show success or failure, and reset; raw fences remain editable when the caret enters them
+
+Compare a `typescript` fence and a `calls` fence with the same synthetic source beside each other in stock Obsidian and Baseline, in light and dark appearances
+
+- Compare the frame, padding, row spacing, and copy icon on hover
+- Comments should match ordinary code comments without italics, while args stay distinct
+- Long trees should stay aligned and scroll to their final character, with readable added and removed rows
+- With Style Settings installed, verify Taproot's custom comment color toggle, light/dark pickers, and italic comments toggle
+- Both toggles start off; disabling them restores the theme, and ordinary code blocks stay unchanged
+- Disable/re-enable Taproot and switch reading/live preview repeatedly to check for duplicate or lingering copy buttons
 
 Use the Obsidian CLI with `vault=vault` only after confirming `obsidian vault=vault vault info=path` points to this example directory, since other vaults may also be named vault
 

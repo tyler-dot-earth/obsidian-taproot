@@ -1,6 +1,6 @@
 {
 	"name": "obsidian-taproot",
-	"version": "0.1.0",
+	"version": "0.1.1",
 	"private": true,
 	"description": "Highlight call trees in Obsidian planning and review notes.",
 	"homepage": "https://github.com/tyler-dot-earth/obsidian-taproot#readme",

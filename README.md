@@ -42,7 +42,15 @@ PiService.createAgentSession(options)
 
 Calls, receivers, constructors, args, types, errors, side effects, locations, notes, and sections receive distinct styles, with diff tints and subtle indent guides
 
-Select text normally or use **Copy** to copy the original block, including its whitespace, with unknown syntax kept as plain text
+Taproot inherits the native code-block frame, spacing, and typography, uses the theme’s `--code-*` syntax colors, and keeps trees unwrapped with horizontal scrolling
+
+Comments follow `--code-comment` (falling back to `--text-muted`) without italics; args use the normal code color
+
+With the optional [Style Settings](https://github.com/community-archive/obsidian-style-settings) plugin, **Taproot** offers a custom comment color toggle, separate light/dark color pickers, and an italic comments toggle, all scoped to Taproot
+
+Both toggles default to off, so installing Style Settings keeps comments following the theme until you opt in
+
+Select text normally or use the native copy icon to copy the original block, including its whitespace, with unknown syntax kept as plain text
 
 Use `Production:`, `Tests:`, `Before:`, or `After:` for sections, `//`, `#`, or `—` for notes, and explicit `input:`, `output:`, `errors:`, or `side effects:` annotations separated by `;` or `|`
 

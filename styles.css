@@ -1,23 +1,32 @@
-.taproot-block pre.taproot {
-	position: relative;
-	padding: var(--size-4-4);
-	overflow-x: auto;
-	color: var(--text-normal);
-	background: var(--code-background);
-	border: 1px solid var(--background-modifier-border);
-	border-radius: var(--radius-m);
-}
-.taproot-block .taproot code {
-	display: block;
-	width: max-content;
-	min-width: 100%;
-	padding: 0;
+/* @settings
+name: Taproot
+id: taproot
+settings:
+  - id: taproot-custom-comment-color
+    title: Custom comment color
+    description: Off follows the theme's code comment color
+    type: class-toggle
+    default: false
+  - id: taproot-comment-color
+    title: Comment color
+    description: Used only when Custom comment color is on
+    type: variable-themed-color
+    format: hex
+    default-light: '#6b7280'
+    default-dark: '#9ca3af'
+  - id: taproot-comment-italics
+    title: Italic comments
+    type: class-toggle
+    default: false
+*/
+
+/* The native pre/code rules own the frame and typography; trees never wrap. */
+.taproot-block pre.taproot > code {
 	white-space: pre;
-	font-family: var(--font-monospace);
-	font-size: var(--code-size);
-	line-height: 1.7;
-	background: transparent;
-	color: inherit;
+}
+/* Leave Obsidian's adjacent live-preview edit action its own hit area. */
+.markdown-source-view .taproot-block .copy-code-button {
+	inset-inline-end: calc(var(--icon-size) + var(--size-4-3));
 }
 .taproot-line {
 	display: inline-block;
@@ -34,59 +43,68 @@
 }
 .taproot-tree,
 .taproot-arrow {
-	color: var(--text-faint);
+	color: var(--code-punctuation, var(--text-muted));
 }
 .taproot-call {
-	color: var(--color-cyan);
-	font-weight: 600;
+	color: var(--code-function, var(--text-normal));
 }
 .taproot-receiver {
-	color: var(--color-blue);
+	color: var(--code-property, var(--text-normal));
 }
 .taproot-new {
-	color: var(--color-purple);
-	font-weight: 600;
+	color: var(--code-keyword, var(--text-normal));
 }
 .taproot-args {
-	color: var(--text-muted);
+	color: var(--code-normal, var(--text-normal));
 }
 .taproot-type {
-	color: var(--color-purple);
+	color: var(--code-value, var(--text-normal));
 }
 .taproot-error {
-	color: var(--color-red);
+	color: var(--code-operator, var(--text-error));
 }
 .taproot-side-effect {
-	color: var(--color-orange);
+	color: var(--code-important, var(--text-normal));
 }
 .taproot-location {
-	color: var(--color-green);
+	color: var(--code-string, var(--text-normal));
 	text-decoration: underline dotted;
 	text-underline-offset: 3px;
 }
 .taproot-comment {
-	color: var(--text-muted);
-	font-style: italic;
+	color: var(--code-comment, var(--text-muted));
+	font-style: normal;
 }
 .taproot-section {
-	color: var(--text-normal);
+	color: var(--code-normal, var(--text-normal));
 	font-weight: 700;
 }
 .taproot-add {
-	background: rgba(var(--color-green-rgb), 0.12);
+	background: color-mix(in srgb, var(--text-success, var(--color-green)) 12%, transparent);
 }
 .taproot-remove {
-	background: rgba(var(--color-red-rgb), 0.12);
+	background: color-mix(in srgb, var(--text-error, var(--color-red)) 12%, transparent);
 }
+/* Normal code text keeps theme status colors readable over the row tints. */
 .taproot-diff-add {
-	color: var(--color-green);
+	color: color-mix(
+		in srgb,
+		var(--text-success, var(--color-green)) 45%,
+		var(--code-normal, var(--text-normal))
+	);
 	font-weight: 700;
 }
 .taproot-diff-remove {
-	color: var(--color-red);
+	color: color-mix(
+		in srgb,
+		var(--text-error, var(--color-red)) 45%,
+		var(--code-normal, var(--text-normal))
+	);
 	font-weight: 700;
 }
-.taproot-block .copy-code-button {
-	top: var(--size-4-2);
-	right: var(--size-4-2);
+.taproot-custom-comment-color .taproot-comment {
+	color: var(--taproot-comment-color, var(--code-comment, var(--text-muted)));
+}
+.taproot-comment-italics .taproot-comment {
+	font-style: italic;
 }

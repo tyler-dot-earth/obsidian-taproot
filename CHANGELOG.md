@@ -8,6 +8,15 @@ All notable changes to Taproot are documented here
 
 - Broader long-line profiling is deferred until after 0.1.0, since normal planning call stacks are short; the small, completed unknown-run fix and its regression tests are included in 0.1.0
 
+## [0.1.1] - 2026-12-17
+
+### Changed
+
+- Match the theme’s code block frame, spacing, typography, and copy icon in reading view
+- Use the theme’s comment color by default, with optional light and dark colors and italics in Style Settings
+- Improve the contrast of added and removed line markers using the theme’s own colors
+- Keep the copy and edit buttons separate in live preview
+
 ## [0.1.0] - 2026-12-16
 
 ### Added
@@ -25,5 +34,6 @@ All notable changes to Taproot are documented here
 - Preserve Unicode line and paragraph separators following section headers in parsed tokens and rendered HTML
 - Consume unknown runs once and merge adjacent plain tokens instead of repeatedly scanning long suffixes and emitting a span per character
 
-[Unreleased]: https://github.com/tyler-dot-earth/obsidian-taproot/compare/0.1.0...HEAD
+[Unreleased]: https://github.com/tyler-dot-earth/obsidian-taproot/compare/0.1.1...HEAD
+[0.1.1]: https://github.com/tyler-dot-earth/obsidian-taproot/releases/tag/0.1.1
 [0.1.0]: https://github.com/tyler-dot-earth/obsidian-taproot/releases/tag/0.1.0

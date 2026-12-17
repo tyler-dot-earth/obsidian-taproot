@@ -17,6 +17,8 @@ export default class TaprootPlugin extends Plugin {
 				context.addChild(block)
 			})
 		}
+
+		this.app.workspace.trigger('parse-style-settings')
 	}
 
 	override onunload(): void {
